@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/env.php
+**/auth.json
+
+# Magento dependencies and generated files
+app/vendor/
+app/generated/
+app/var/
+app/pub/static/
+app/pub/media/
+
+# React dependencies and build output
+store/node_modules/
+store/dist/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
