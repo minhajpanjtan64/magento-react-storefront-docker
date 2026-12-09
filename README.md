@@ -4,7 +4,7 @@
 A full-stack e-commerce project using **Magento Open Source 2.4.7** as the backend and **React 18** as the storefront. The application is containerized using Docker Compose and deployed on an Ubuntu server hosted on AWS EC2.
 
 This repository is also a practical DevOps demonstration covering Linux administration, Git, Docker, container networking, persistent volumes, Nginx reverse proxy, application configuration, and cloud deployment.
-
+and also added the CI/CD for workflow automation
 ---
 
 ## Table of Contents
